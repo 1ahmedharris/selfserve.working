@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="selfserveiac portal eks microservices workload configuration">
+
+	<link rel="shortcut icon" href="cloud.ico">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <title>MCP Server</title>
+
+    <!-- Bootstrap core CSS -->
+    <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+
+    <!-- Additional CSS Files -->
+    <link rel="stylesheet" href="assets/css/fontawesome.css">
+    <link rel="stylesheet" href="assets/css/eks-microservices-style.css">
+    <link rel="stylesheet" href="assets/css/owl.css">
+    <link rel="stylesheet" href="assets/css/animate.css">
+    <link rel="stylesheet" href="https://unpkg.com/swiper@7/swiper-bundle.min.css">
+
+
+  </head>
+
+<body>
+
+
+  <!-- ***** Header Area Start ***** -->
+  <header class="header-area header-sticky">
+      <div class="container">
+          <div class="row">
+              <div class="col-12">
+                  <nav class="main-nav">
+                     <ul class="nav">
+						  <li><a href="https://ahmedharris.com"> <i class="fa fa-paper-plane" aria-hidden="true"></i></a></li>
+						  <li><a href="https://guest.selfserveiac.com"> <i class="fa fa-desktop" aria-hidden="true"></i></a></li>
+						  <li><a href="https://github.com/1ahmedharris"> <i class="fab fa-github" aria-hidden="true"></i></a></li>
+						  <li><a href="https://linkedin.com"> <i class="fab fa-linkedin" aria-hidden="true"></i></a></li>
+                      <a class='menu-trigger'>
+                          <span>Menu</span>
+                      </a>
+                      <!-- ***** Menu End ***** -->
+                  </nav>
+              </div>
+          </div>
+      </div>
+  </header>
+  <!-- ***** Header Area End ***** -->
+
+
+
+  <section class="about-us" id="about">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <div class="section-heading">
+            <h4>MCP Server</h4>
+          </div>
+        </div>
+        <div class="col-lg-8">
+          <div class="naccs">
+            <div class="tabs">
+              <div class="row">
+                <div class="col-lg-12">
+                  <div class="menu">
+                    <div class="active gradient-border"><span>System</span></div>
+                    <div class="gradient-border"><span>Specs</span></div>
+					<div class="gradient-border"><span>Cost Optimization</span></div>
+                  </div>
+                </div>
+                  <div class="col-lg-12">
+                  <ul class="nacc">
+                    <li class="active">
+                      <div>
+                        <div class="main-list">
+                          <span class="title"></span>
+                          <span class="title"></span>
+                          <span class="title"></span>
+                          <span class="title"></span>
+                        </div>
+						
+					
+						
+						<div class="list-item item-item">
+                          <span class="item item-title">Compute</span>
+                          <span class="item">eks managed node group </span>
+                          <span class="item">min pods 1 max pods 3</span>
+                        </div>
+						
+                        <div class="list-item">
+                          <span class="item item-title">VPC</span>
+                          <span class="item">10.0.0.0</span>
+                          <span class="item">AWS VPC CNI</span>                 
+                        </div>
+                        <div class="list-item">
+                          <span class="item item-title">Storage</span>
+                          <span class="item">s3</span>
+                          <span class="item">DynamoDB</span>
+                          <span class="item"></span>
+                        </div>
+                      </div>
+                    </li>
+                    
+                    
+                    <li>
+                      <div>
+                        <div class="main-list">
+                          <span class="title"></span>
+                          <span class="title"></span>
+                          <span class="title"></span>
+                          <span class="title"></span>
+                        </div>
+						
+
+                        <div class="list-item">
+                          <span class="item item-title">Instance Type</span>
+                          <span class="item">t4g.small</span>
+                          <span class="item">m7g.medium</span>
+                          <span class="item">c7g.large</span>						  
+                          <span class="item">r6i.xlarge</span>
+                        </div>
+						
+                        <div class="list-item">
+                          <span class="item item-title">Cores</span>
+                          <span class="item">2</span>
+                          <span class="item">4</span>
+                          <span class="item">8</span>
+                        </div>
+                        <div class="list-item">
+                          <span class="item item-title">RAM</span>
+                          <span class="item">4GB</span>
+                          <span class="item">8GB</span>
+                          <span class="item">16GB</span>
+                        </div>
+                        <div class="list-item item-title">
+                          <span class="item item-title">NIC</span>
+                          <span class="item">1GB/s</span>
+                          <span class="item">10GB/s</span>
+                        </div>
+                        <div class="list-item item-title">
+                          <span class="item item-title">Storage</span>
+                          <span class="item">s3</span>
+                          <span class="item">DynamoDB</span>
+                        </div>
+		          		
+						<div class="list-item last-item">
+                          <span class="item item-title">Security Groups</span>
+                          <span class="item">ALB Allow 443</span>
+                          <span class="item">Nodes Allow 80</span>
+                          
+                        </div>
+                    </li>
+					
+					
+					
+				    <li>
+					
+					  <div>
+                        <div class="main-list">
+                          <span class="title"></span>
+                          <span class="title"></span>
+                          <span class="title"></span>
+                          <span class="title"></span>
+						  <span class="title"></span>
+                        </div>
+						
+						<div class="list-item">
+                          <span class="item item-title">Costs</span>
+						  <span class="item">t4g.small $0.08 /hr</span>
+                          <span class="item">m7g.med $0.14 /hr</span>
+                          <span class="item">c7g.large $0.20 /hr</span>
+						  <!--      <span class="item">r6i.xlarge $0.24 /hr</span>     -->
+                          
+                        </div>
+						
+                        <div class="list-item">
+                          <span class="item item-title">Compute Layer</span>
+						  <span class="item">Graviton for baseline workloads</span>
+						  <span class="item">Use Spot instances when possible</span>
+                        </div>
+                        <div class="list-item">
+                          <span class="item item-title">Storage Layer</span>
+						  <span class="item">S3 for log, backups, and file uploads</span>
+						  <span class="item">file uploads</span>
+                        </div>
+                        <div class="list-item">
+                          <span class="item item-title">Data Layer</span>
+                          <span class="item">RDS</span>
+                          <span class="item">noSQL</span>
+                          <span class="item"></span>
+                        </div>
+
+                    </li>
+					
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+		
+		
+        <div class="col-lg-4">
+		  <img src= "eks-architecture.png" alt= "3-tier" style="width:375px;height:295px;">
+          <div class="right-content">
+		    
+            <h4>Architecture</h4>
+            <p>MCP Server ......... </p>
+			
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="calculator">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <div class="section-heading">
+            <h4>Configure Your Workload</h4>
+          </div>
+		  
+          <form id="calculate" action="" method="get">
+            <div class="row">	
+			
+             <div class="col-lg-6">
+                <fieldset>
+                  <label for="name">Workload Name</label>
+                  <input type="name" name="name" id="name" placeholder="" autocomplete="on" required>
+                </fieldset>
+              </div>
+              
+              
+              
+			  
+
+
+         
+<!--  
+               <div class="col-lg-12">
+                <fieldset>
+                  <label for="chooseOption" class="form-label">specs</label>
+                  <select name="Category" class="form-select" aria-label="Default select example" id="chooseOption" onchange="this.form.click()">
+                      <option selected>Choose an Option</option>
+                      <option type="checkbox" name="option1" value="Online Banking">Online Banking</option>
+                      <option value="Financial Control">Financial Control</option>
+                      <option value="Yearly Profit">Yearly Profit</option>
+                      <option value="Crypto Investment">Crypto Investment</option>
+                  </select>
+              </fieldset>
+             </div>
+        ""
+        -->
+
+              
+              
+    
+              <div class="col-lg-6">
+                <fieldset>
+                  <label for="chooseOption" class="form-label">Worker Nodes</label>
+                  <select name="Category" class="form-select" aria-label="Default select example" id="chooseOption" onchange="this.form.click()">
+                      <option selected>Choose an Option</option>
+                      <option type="checkbox" name="option1" value="Online Banking">t4g.small</option>
+                      <option value="Financial Control">m6g.medium</option>
+                      <option value="Yearly Profit">c7g.large</option>
+                      <option value="Yearly Profit">r6i.xlarge</option>
+                  </select>
+              </fieldset>
+              </div>
+			  
+			  
+			  
+			  <div class="col-lg-6">
+                <fieldset>
+                  <label for="chooseOption" class="form-label">Capacity</label>
+                  <select name="Category" class="form-select" aria-label="Default select example" id="chooseOption" onchange="this.form.click()">
+                      <option selected>Choose an Option</option>
+                      <option value="Financial Control">On Demand</option>
+                      <option value="Yearly Profit">Spot Instances</option>
+                  </select>
+              </fieldset>
+              </div>
+              
+             
+              <div class="col-lg-6">
+                <fieldset>
+                  <label for="chooseOption" class="form-label">vCPU</label>
+                  <select name="Category" class="form-select" aria-label="Default select example" id="chooseOption" onchange="this.form.click()">
+                      <option selected>Choose an Option</option>
+                      <option type="checkbox" name="option1" value="Online Banking">2</option>
+                      <option value="Financial Control">4</option>
+                      <option value="Yearly Profit">8</option>
+                  </select>
+              </fieldset>
+              </div>
+            
+              
+              <div class="col-lg-6">
+                <fieldset>
+                  <label for="chooseOption" class="form-label">AMI</label>
+                  <select name="Category" class="form-select" aria-label="Default select example" id="chooseOption" onchange="this.form.click()">
+                      <option selected>Choose an Option</option>
+
+                      <option value="Financial Control">AL2023_ARM_64</option>
+                      <option value="Yearly Profit">Yearly Profit</option>
+                      <option value="Crypto Investment">Crypto Investment</option>
+                  </select>
+              </fieldset>
+              </div>
+              
+              
+              
+              
+              <div class="col-lg-6">
+                <fieldset>
+                  <label for="chooseOption" class="form-label">RAM</label>
+                  <select name="Category" class="form-select" aria-label="Default select example" id="chooseOption" onchange="this.form.click()">
+                      <option selected>Choose an Option</option>
+                      <option type="checkbox" name="option1" value="Online Banking">2 GB</option>
+                      <option value="Financial Control">4 GB</option>
+                      <option value="Yearly Profit">8 GB</option>
+
+                  </select>
+              </fieldset>
+              </div>
+             
+              
+              
+              
+              <div class="col-lg-6">
+                <fieldset>
+                  <label for="chooseOption" class="form-label">Database</label>
+                  <select name="Category" class="form-select" aria-label="Default select example" id="chooseOption" onchange="this.form.click()">
+                      <option selected>Choose an Option</option>
+                      <option type="checkbox" name="option1" value="Online Banking">AWS RDS</option>
+                      <option type="checkbox" name="option1" value="Online Banking">AWS Aurora</option>
+                      <option value="Financial Control">DynamoDB</option>
+                  </select>
+              </fieldset>
+              </div>
+               
+      
+              
+              <div class="col-lg-6">
+                <fieldset>
+                  <label for="chooseOption" class="form-label">NIC</label>
+                  <select name="Category" class="form-select" aria-label="Default select example" id="chooseOption" onchange="this.form.click()">
+                      <option selected>Choose an Option</option>
+                      <option type="checkbox" name="option1" value="Online Banking">1 GB/s</option>
+                      <option value="Financial Control">10 GB/s</option>
+                  </select>
+              </fieldset>
+              </div>
+              
+              
+              
+              <div class="col-lg-6">
+                <fieldset>
+                  <label for="vpc name">VPC Name</label>
+                  <input type="name" name="name" id="name" placeholder="" autocomplete="on" required>
+                </fieldset>
+              </div>
+              
+               
+             
+             
+             <div class="col-lg-6">
+                <fieldset>
+                  <label for="chooseOption" class="form-label">Subnets</label>
+                  <select name="Category" class="form-select" aria-label="Default select example" id="chooseOption" onchange="this.form.click()">
+                      <option selected>Choose an Option</option>
+                      <option type="checkbox" name="option1" value="Online Banking">2</option>
+                      <option value="Financial Control">4</option>
+                      <option value="Yearly Profit">6</option>
+                  </select>
+              </fieldset>
+              </div>
+            
+              
+              
+              <div class="col-lg-6">
+                <fieldset>
+                  <label for="chooseOption" class="form-label">Availability Zones</label>
+                  <select name="Category" class="form-select" aria-label="Default select example" id="chooseOption" onchange="this.form.click()">
+                      <option selected>Choose an Option</option>
+                      <option type="checkbox" name="option1" value="Online Banking">us-east-1a</option>
+                      <option value="Financial Control">us-east-1b</option>
+                      <option value="Yearly Profit">us-east-1c</option>
+                  </select>
+              </fieldset>
+              </div>
+              
+              
+              
+        
+              
+              
+              
+              <div class="col-lg-12">
+                <fieldset>
+                  <button type="submit" id="form-submit" class="orange-button">Launch</button>
+                </fieldset>
+              </div>
+            </div>
+          </form>
+      </div>
+    </div>
+	
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <p><b>selfserveiac</b></p>
+        </div>
+		<ul class="nav">
+						  <li><a href="https://ahmedharris.com"> <i class="fa fa-paper-plane" aria-hidden="true"></i></a></li>
+						  <li><a href="https://guest.selfserveiac.com"> <i class="fa fa-desktop" aria-hidden="true"></i></a></li>
+						  <li><a href="https://github.com/1ahmedharris"> <i class="fab fa-github" aria-hidden="true"></i></a></li>
+						  <li><a href="https://linkedin.com"> <i class="fab fa-linkedin" aria-hidden="true"></i></a></li>
+                        </ul>      
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <!-- Bootstrap core JavaScript -->
+    <script src="vendor/jquery/jquery.min.js"></script>
+    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+    <script src="assets/js/isotope.min.js"></script>
+    <script src="assets/js/owl-carousel.js"></script>
+
+    <script src="assets/js/tabs.js"></script>
+    <script src="assets/js/swiper.js"></script>
+    <script src="assets/js/custom.js"></script>
+    <script>
+        var interleaveOffset = 0.5;
+
+      var swiperOptions = {
+        loop: true,
+        speed: 1000,
+        grabCursor: true,
+        watchSlidesProgress: true,
+        mousewheelControl: true,
+        keyboardControl: true,
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev"
+        },
+        on: {
+          progress: function() {
+            var swiper = this;
+            for (var i = 0; i < swiper.slides.length; i++) {
+              var slideProgress = swiper.slides[i].progress;
+              var innerOffset = swiper.width * interleaveOffset;
+              var innerTranslate = slideProgress * innerOffset;
+              swiper.slides[i].querySelector(".slide-inner").style.transform =
+                "translate3d(" + innerTranslate + "px, 0, 0)";
+            }
+          },
+          touchStart: function() {
+            var swiper = this;
+            for (var i = 0; i < swiper.slides.length; i++) {
+              swiper.slides[i].style.transition = "";
+            }
+          },
+          setTransition: function(speed) {
+            var swiper = this;
+            for (var i = 0; i < swiper.slides.length; i++) {
+              swiper.slides[i].style.transition = speed + "ms";
+              swiper.slides[i].querySelector(".slide-inner").style.transition =
+                speed + "ms";
+            }
+          }
+        }
+      };
+
+      var swiper = new Swiper(".swiper-container", swiperOptions);
+    </script>
+ 
+ 
+ </body>
+</html>
